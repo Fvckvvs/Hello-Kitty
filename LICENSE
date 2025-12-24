@@ -1,0 +1,47 @@
+MIT License
+
+Copyright (c) 2025 Hello Kitty Drawing Animation Project
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+ADDITIONAL NOTICES:
+
+1. Hello Kitty Character Rights:
+   The Hello Kitty character is a trademark of Sanrio Co., Ltd.
+   This project is created for educational and personal use purposes only.
+   Commercial use may require permission from Sanrio Co., Ltd.
+
+2. Google Fonts:
+   This project uses fonts from Google Fonts (Poppins, Dancing Script).
+   These fonts are licensed under the Open Font License (OFL).
+
+3. Third-party Assets:
+   Any third-party assets used in this project retain their original licenses.
+
+4. Usage Guidelines:
+   - This code is free to use for personal and educational projects
+   - Attribution is appreciated but not required
+   - For commercial use, please ensure compliance with character licensing
+   - Modifications and improvements are encouraged
+
+5. Disclaimer:
+   This project is not affiliated with or endorsed by Sanrio Co., Ltd.
+   It is an independent creative project showcasing web animation techniques.
